@@ -2,7 +2,7 @@
   <img src="https://media.giphy.com/media/Mk8jpXI3d53J6fFJBr/giphy.gif" width="700" alt="Ren Amamiya" />
 </p>
 
-<h1 align="center">Hi, I'm Vel / Naufal 👋</h1>
+<h1 align="center">Hi, I'm Vel</h1>
 
 <p align="center">
   Computer Science Student · Developer · Manga Reader
