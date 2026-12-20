@@ -41,7 +41,7 @@
     <td align="center"><a href="https://www.espressif.com/en/products/socs/esp32-s3"><img src="https://cdn.simpleicons.org/espressif" width="52" height="52" alt="ESP32-S3" /><br />ESP32-S3</a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://github.com/openbot-hub/openbot"><img src="./openbot-icon.svg" width="52" height="52" alt="OpenBot" /><br />OpenBot</a></td>
+    <td align="center"><a href="https://github.com/openbot-hub/openbot"><img src="./openbot-purple.png" width="52" height="52" alt="OpenBot" /><br />OpenBot</a></td>
     <td align="center"><a href="https://muse.ai"><img src="https://muse.ai/images/landing/brand/muse-logo.svg" width="52" height="52" alt="Muse" /><br />Muse</a></td>
     <td align="center"><a href="https://github.com/NousResearch/hermes-agent"><img src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/apps/desktop/public/apple-touch-icon.png" width="52" height="52" alt="Hermes Agent" /><br />Hermes Agent</a></td>
     <td align="center"><a href="https://9router.com"><img src="./9router-icon.png" width="52" height="52" alt="9Router" /><br />9Router</a></td>
@@ -50,10 +50,10 @@
 
 ## GitHub activity
 <p align="center">
-  <img src="./paimon-activity.svg" alt="GitHub contribution calendar with animated Paimon" width="800" />
+  <img src="./lumine-activity.svg" alt="GitHub contribution calendar with animated Lumine" width="800" />
 </p>
 
-<sub>Paimon sticker by HoYoverse · <a href="https://www.hoyolab.com/article/25261279">Genshin Impact Character Stickers</a>.</sub>
+<sub>Lumine sticker by HoYoverse · <a href="https://www.hoyolab.com/article/25261279">Genshin Impact Character Stickers</a>.</sub>
 
 
 <picture>
