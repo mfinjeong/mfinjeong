@@ -11,14 +11,18 @@
 <p align="center">Computer Science student at Universitas Negeri Medan</p>
 
 <p align="center">
-  <a href="mailto:kenn.asanami@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="30" height="30" alt="Email Vel via Gmail" /></a>
+  <a href="https://cachyos.org/"><img src="https://img.shields.io/badge/Linux-CachyOS-19A9A1?style=flat-square&amp;logo=cachyos&amp;logoColor=white" alt="Linux · CachyOS" /></a>
+  <a href="https://zed.dev/"><img src="https://img.shields.io/badge/Editor-Zed-6554C0?style=flat-square&amp;logo=zedindustries&amp;logoColor=white" alt="Editor · Zed" /></a>
+  <a href="mailto:kenn.asanami@gmail.com"><img src="https://img.shields.io/badge/Contact-Gmail-B94136?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email Vel via Gmail" /></a>
 </p>
 
 ## Featured projects
 
-- ⚙️ **[Round Robin Simulator](https://github.com/mfinjeong/ROUND-ROBIN-SIM)** · Visualize how a CPU scheduler shares time between processes. [Try the demo ↗](https://roundrobin-sim.vercel.app)
-- 🧪 **[NeoChem](https://github.com/mfinjeong/NeoChem)** · Learn chemistry on Android with Kotlin and Jetpack Compose.
-- 🛡️ **[WarrantyIDEA](https://github.com/mfinjeong/WarrantyIDEA-BETA)** · Explore a frontend prototype for warranties and after-sales service.
+| Project | What it does |
+| --- | --- |
+| **[Round Robin Simulator](https://github.com/mfinjeong/ROUND-ROBIN-SIM)** | Visualize how a CPU scheduler shares time between processes. [Live demo ↗](https://roundrobin-sim.vercel.app) |
+| **[NeoChem](https://github.com/mfinjeong/NeoChem)** | Learn chemistry on Android with Kotlin and Jetpack Compose. |
+| **[WarrantyIDEA](https://github.com/mfinjeong/WarrantyIDEA-BETA)** | Explore a frontend prototype for warranties and after-sales service. |
 
 ## Stack & tools
 
@@ -28,8 +32,9 @@
 **Web & Android**  
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,laravel" alt="HTML, CSS, React, Next.js, Tailwind CSS, Laravel" />
 
-**Developer tools**  
-<img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub" />
+**Development setup**  
+<img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub" />  
+[Zed](https://zed.dev/) · [CachyOS Linux](https://cachyos.org/)
 
 **Mobile, embedded & AI tools**
 
