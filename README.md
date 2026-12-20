@@ -61,13 +61,16 @@
 
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mfinjeong&amp;utcOffset=7&amp;theme=github_dark" />
-    <img width="320" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mfinjeong&amp;utcOffset=7&amp;theme=github" alt="GitHub contribution statistics" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mfinjeong&amp;utcOffset=7&amp;theme=github_dark" />
-    <img width="320" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mfinjeong&amp;utcOffset=7&amp;theme=github" alt="GitHub commit activity by hour in Western Indonesia Time (UTC+7)" />
-  </picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mfinjeong&amp;theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mfinjeong&amp;theme=github" alt="GitHub activity summary for mfinjeong" />
+</picture>
 
-<sub>Activity cards by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>.</sub>
+<sub>Activity card by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>.</sub>
 
+### Achievements
+
+<p>
+  <a href="https://github.com/mfinjeong?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="72" height="72" alt="Pull Shark" /></a>
+  <br />
+  <strong>Pull Shark</strong> · 2 pull requests merged
+</p>
