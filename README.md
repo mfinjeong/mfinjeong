@@ -36,23 +36,20 @@
   <tr>
     <td align="center"><a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="52" height="52" alt="" /><br />VS Code</a></td>
     <td align="center"><a href="https://zed.dev/"><img src="https://cdn.simpleicons.org/zedindustries/6554C0" width="52" height="52" alt="" /><br />Zed</a></td>
-    <td align="center"><a href="https://opencode.ai/"><img src="https://cdn.simpleicons.org/opencode/808080" width="52" height="52" alt="" /><br />OpenCode</a></td>
     <td align="center"><a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" width="52" height="52" alt="" /><br />Android Studio</a></td>
-  </tr>
-  <tr>
     <td align="center"><a href="https://cachyos.org/"><img src="https://cdn.simpleicons.org/cachyos/168F86" width="52" height="52" alt="" /><br />CachyOS</a></td>
     <td align="center"><a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="52" height="52" alt="" /><br />Figma</a></td>
-    <td align="center"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="52" height="52" alt="" /><br />Git</a></td>
-    <td align="center"><a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="" /><br />GitHub</a></td>
   </tr>
   <tr>
+    <td align="center"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="52" height="52" alt="" /><br />Git</a></td>
+    <td align="center"><a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="" /><br />GitHub</a></td>
     <td align="center"><a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="52" height="52" alt="" /><br />Docker</a></td>
     <td align="center"><a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="52" height="52" alt="" /><br />Supabase</a></td>
     <td align="center"><a href="https://ddev.com/"><img src="https://ddev.com/favicon/apple-touch-icon.png" width="52" height="52" alt="" /><br />DDEV</a></td>
   </tr>
 </table>
 
-**Mobile, embedded & AI tools**
+**Mobile & embedded**
 
 <table>
   <tr>
@@ -61,9 +58,15 @@
     <td align="center"><a href="https://rust-lang.org"><img src="https://www.rust-lang.org/static/images/rust-logo-blk.svg" width="52" height="52" alt="Rust" /><br />Rust</a></td>
     <td align="center"><a href="https://www.espressif.com/en/products/socs/esp32-s3"><img src="https://cdn.simpleicons.org/espressif" width="52" height="52" alt="ESP32-S3" /><br />ESP32-S3</a></td>
   </tr>
+</table>
+
+**AI tools**
+
+<table>
   <tr>
+    <td align="center"><a href="https://opencode.ai/"><img src="https://cdn.simpleicons.org/opencode/808080" width="52" height="52" alt="" /><br />OpenCode</a></td>
+    <td align="center"><a href="https://antigravity.google/"><img src="https://antigravity.google/assets/image/antigravity-logo.png" width="52" height="52" alt="" /><br />Antigravity</a></td>
     <td align="center"><a href="https://github.com/openbot-hub/openbot"><img src="./openbot-official.png" width="52" height="52" alt="OpenBot" /><br />OpenBot</a></td>
-    <td align="center"><a href="https://muse.ai"><img src="https://muse.ai/images/landing/brand/muse-logo.svg" width="52" height="52" alt="Muse" /><br />Muse</a></td>
     <td align="center"><a href="https://github.com/NousResearch/hermes-agent"><img src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/apps/desktop/public/apple-touch-icon.png" width="52" height="52" alt="Hermes Agent" /><br />Hermes Agent</a></td>
     <td align="center"><a href="https://9router.com"><img src="./9router-icon.png" width="52" height="52" alt="9Router" /><br />9Router</a></td>
   </tr>
