@@ -11,7 +11,7 @@
 <p align="center">Computer Science student at Universitas Negeri Medan</p>
 
 <p align="center">
-  <a href="mailto:kenn.asanami@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="30" height="30" alt="Email Vel via Gmail" /></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kenn.asanami%40gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="30" height="30" alt="Email Vel via Gmail" /></a>
 </p>
 
 ## Featured projects
