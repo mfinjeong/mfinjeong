@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./github-terminal-animated.svg" alt="Vel’s GitHub terminal. @mfinjeong builds web, Android, and embedded projects." width="840" />
+  <img src="./github-terminal-phainon.svg" alt="Vel’s GitHub terminal. @mfinjeong builds web, Android, and embedded projects." width="840" />
 </p>
-
-<p align="center"><sub>Phainon sticker by <a href="https://www.hoyolab.com/article/39669834">LycielGI</a>.</sub></p>
 
 <h1 align="center">Hi, I'm Vel</h1>
 
