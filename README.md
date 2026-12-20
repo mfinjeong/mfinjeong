@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-banner.svg" alt="Lelouch from Code Geass" width="840" />
+  <img src="./github-terminal.svg" alt="Vel’s GitHub terminal. @mfinjeong builds web, Android, and embedded projects." width="840" />
 </p>
 
 <h1 align="center">Hi, I'm Vel</h1>
