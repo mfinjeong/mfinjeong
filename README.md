@@ -31,7 +31,23 @@
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,laravel" alt="HTML, CSS, React, Next.js, Tailwind CSS, Laravel" />
 
 **Development setup**  
-<img src="https://skillicons.dev/icons?i=vscode,git,github" alt="VS Code, Git, GitHub" />  
+
+<table>
+  <tr>
+    <td align="center"><a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="52" height="52" alt="" /><br />VS Code</a></td>
+    <td align="center"><a href="https://opencode.ai/"><img src="https://cdn.simpleicons.org/opencode/808080" width="52" height="52" alt="" /><br />OpenCode</a></td>
+    <td align="center"><a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" width="52" height="52" alt="" /><br />Android Studio</a></td>
+    <td align="center"><a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="52" height="52" alt="" /><br />Figma</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="52" height="52" alt="" /><br />Git</a></td>
+    <td align="center"><a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="" /><br />GitHub</a></td>
+    <td align="center"><a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="52" height="52" alt="" /><br />Docker</a></td>
+    <td align="center"><a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="52" height="52" alt="" /><br />Supabase</a></td>
+    <td align="center"><a href="https://ddev.com/"><img src="https://ddev.com/favicon/apple-touch-icon.png" width="52" height="52" alt="" /><br />DDEV</a></td>
+  </tr>
+</table>
+
 <a href="https://cachyos.org/"><img src="https://img.shields.io/badge/Linux-CachyOS-19A9A1?style=flat-square&amp;logo=cachyos&amp;logoColor=white" alt="Linux · CachyOS" /></a>
 <a href="https://zed.dev/"><img src="https://img.shields.io/badge/Editor-Zed-6554C0?style=flat-square&amp;logo=zedindustries&amp;logoColor=white" alt="Editor · Zed" /></a>
 
