@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 352" role="img" aria-labelledby="title desc">
   <title id="title">Vel's GitHub terminal</title>
-  <desc id="desc">A purple terminal introduces Vel, also known as mfinjeong, and highlights web, Android, and embedded projects.</desc>
+  <desc id="desc">Chibi Phainon sits beside a purple terminal that introduces Vel, also known as mfinjeong, and highlights web, Android, and embedded projects.</desc>
   <defs>
     <linearGradient id="background" x2="1" y2="1">
       <stop stop-color="#1c1034"/>
@@ -21,9 +21,24 @@
     <text x="30" y="90" font-size="23" fill="#faf4ff"><tspan fill="#d1a6ff">vel@github</tspan> <tspan fill="#a5dfcd">~ $</tspan> sudo profile --show</text>
     <g transform="translate(33 108)">
       <ellipse cx="116" cy="166" rx="90" ry="18" fill="#170e2b" opacity=".55"/>
-      <path d="M51 94 45 32q-2-12 10-7l46 25q17-4 35 0l46-25q12-5 10 7l-6 62q10 14 10 32c0 34-37 47-78 47s-78-13-78-47q0-18 11-32z" fill="url(#mascot)" stroke="#211136" stroke-width="5"/>
-      <path d="m57 43 28 17-25 16zm123 0-28 17 25 16z" fill="#dd9fe8"/>
-      <path d="m80 106 15 10-15 10m62-20 15 10-15 10m-32 10h15" fill="none" stroke="#4b2877" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g stroke="#241b43" stroke-width="4" stroke-linejoin="round">
+        <path d="M60 157q12-25 43-29h30q31 4 43 29l-15 17H75z" fill="#29386c"/>
+        <path d="m85 142 33 27 32-27-20-13h-24z" fill="#faf2de"/>
+        <path d="M66 92q-15-11-15 4 0 12 15 15m102-19q15-11 15 4 0 12-15 15" fill="#ffdccc"/>
+        <path d="M63 77q0-47 55-47t55 47v26q-3 37-55 41-52-4-55-41z" fill="#ffdfcf"/>
+        <path d="M61 104 50 75l13 5-9-22 15 2Q69 35 88 24l-2 13q19-22 49-19l-9 9q33-5 48 14l-12 1q20 12 25 38l-12-6 1 26-16-24-8 10-17-28q-13 22-38 34l4-16-24 23 2-20z" fill="#eaf3ff"/>
+        <path d="M81 54q12-15 34-19m31 4q13 5 21 18" fill="none" stroke="#bbc7ed" stroke-linecap="round"/>
+      </g>
+      <g fill="#428bc6" stroke="#25365d" stroke-width="3">
+        <ellipse cx="94" cy="106" rx="8" ry="11"/>
+        <ellipse cx="143" cy="106" rx="8" ry="11"/>
+      </g>
+      <g fill="#fbffff">
+        <circle cx="92" cy="102" r="3"/>
+        <circle cx="141" cy="102" r="3"/>
+      </g>
+      <path d="M111 123q7 7 14 0" fill="none" stroke="#985b64" stroke-width="3" stroke-linecap="round"/>
+      <path d="m118 154 6 8-6 8-6-8z" fill="#ebc979"/>
       <path d="M21 58q0 13 12 13-12 0-12 13 0-13-12-13 12 0 12-13zm191 16q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10z" fill="#f5cf95"/>
     </g>
     <g font-size="22" fill="#faf4ff">
