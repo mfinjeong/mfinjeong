@@ -74,10 +74,8 @@
 
 ## GitHub activity
 <p align="center">
-  <img src="./lumine-activity.svg" alt="GitHub contribution calendar with animated Lumine" width="800" />
+  <img src="./phainon-activity.svg" alt="GitHub contribution calendar with animated Phainon" width="800" />
 </p>
-
-<sub>Lumine sticker by HoYoverse · <a href="https://www.hoyolab.com/article/25261279">Genshin Impact Character Stickers</a>.</sub>
 
 <p align="center">
   <picture>
