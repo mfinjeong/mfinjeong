@@ -30,26 +30,27 @@
 **Web & Android**  
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,laravel" alt="HTML, CSS, React, Next.js, Tailwind CSS, Laravel" />
 
-**Development setup**  
+**Development setup**
 
 <table>
   <tr>
     <td align="center"><a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="52" height="52" alt="" /><br />VS Code</a></td>
+    <td align="center"><a href="https://zed.dev/"><img src="https://cdn.simpleicons.org/zedindustries/6554C0" width="52" height="52" alt="" /><br />Zed</a></td>
     <td align="center"><a href="https://opencode.ai/"><img src="https://cdn.simpleicons.org/opencode/808080" width="52" height="52" alt="" /><br />OpenCode</a></td>
     <td align="center"><a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" width="52" height="52" alt="" /><br />Android Studio</a></td>
-    <td align="center"><a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="52" height="52" alt="" /><br />Figma</a></td>
   </tr>
   <tr>
+    <td align="center"><a href="https://cachyos.org/"><img src="https://cdn.simpleicons.org/cachyos/168F86" width="52" height="52" alt="" /><br />CachyOS</a></td>
+    <td align="center"><a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" width="52" height="52" alt="" /><br />Figma</a></td>
     <td align="center"><a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="52" height="52" alt="" /><br />Git</a></td>
     <td align="center"><a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="52" height="52" alt="" /><br />GitHub</a></td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="52" height="52" alt="" /><br />Docker</a></td>
     <td align="center"><a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="52" height="52" alt="" /><br />Supabase</a></td>
     <td align="center"><a href="https://ddev.com/"><img src="https://ddev.com/favicon/apple-touch-icon.png" width="52" height="52" alt="" /><br />DDEV</a></td>
   </tr>
 </table>
-
-<a href="https://cachyos.org/"><img src="https://img.shields.io/badge/Linux-CachyOS-19A9A1?style=flat-square&amp;logo=cachyos&amp;logoColor=white" alt="Linux · CachyOS" /></a>
-<a href="https://zed.dev/"><img src="https://img.shields.io/badge/Editor-Zed-6554C0?style=flat-square&amp;logo=zedindustries&amp;logoColor=white" alt="Editor · Zed" /></a>
 
 **Mobile, embedded & AI tools**
 
@@ -75,18 +76,15 @@
 
 <sub>Lumine sticker by HoYoverse · <a href="https://www.hoyolab.com/article/25261279">Genshin Impact Character Stickers</a>.</sub>
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mfinjeong&amp;theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mfinjeong&amp;theme=github" alt="GitHub activity summary for mfinjeong" />
-</picture>
-
-<sub>Activity card by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>.</sub>
-
-### Achievements
-
-<p>
-  <a href="https://github.com/mfinjeong?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="72" height="72" alt="Pull Shark" /></a>
-  <br />
-  <strong>Pull Shark</strong> · 2 pull requests merged
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mfinjeong&amp;theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mfinjeong&amp;theme=github" width="360" alt="GitHub contribution statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mfinjeong&amp;theme=github_dark&amp;utcOffset=7" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mfinjeong&amp;theme=github&amp;utcOffset=7" width="360" alt="Commit activity by hour in WIB (UTC+7)" />
+  </picture>
 </p>
+
+<sub>Activity cards by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>.</sub>
