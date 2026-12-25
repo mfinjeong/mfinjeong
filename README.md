@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/banner.svg" /><img src="./assets/light/banner.svg" width="860" alt="Hi, I'm Vel. Phainon waves from a wheat field." /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/banner.svg" /><img src="./assets/light/banner.svg" width="860" alt="Hi, I'm Vel. Phainon waves from a wheat field while Vigethos sits in it." /></picture>
 </p>
 
 <p align="center">Computer Science student at Universitas Negeri Medan<br />Web apps, Android, and interactive tools</p>
@@ -19,6 +19,8 @@
 <p align="center"><a href="https://roundrobin-sim.vercel.app">Try the Round Robin Simulator live ↗</a></p>
 
 ## Stack & tools
+
+<picture><source media="(max-width: 700px)" srcset="./assets/stickers/blank.svg" /><img align="right" src="./assets/stickers/phainon-me.webp" width="196" alt="Phainon pointing at himself" /></picture>
 
 **Languages**
 
@@ -57,6 +59,8 @@
   <a href="https://supabase.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tools/supabase.svg" /><img src="./assets/light/tools/supabase.svg" width="76" alt="Supabase" /></picture></a>
   <a href="https://ddev.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tools/ddev.svg" /><img src="./assets/light/tools/ddev.svg" width="76" alt="DDEV" /></picture></a>
 </p>
+
+<picture><source media="(max-width: 700px)" srcset="./assets/stickers/blank.svg" /><img align="right" src="./assets/stickers/phainon-gold.webp" width="204" alt="Phainon in his golden Khaslana form" /></picture>
 
 **Mobile & embedded**
 
@@ -97,3 +101,9 @@
 </p>
 
 <sub>Activity cards by <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>.</sub>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/footer.svg" /><img src="./assets/light/footer.svg" width="860" alt="Phainon waves goodbye in front of a low sun over the wheat field." /></picture>
+</p>
+
+<p align="center"><sub>Phainon and Vigethos © HoYoverse, official stickers.</sub><br /><sub>Fan-made profile, not affiliated with HoYoverse.</sub></p>
