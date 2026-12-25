@@ -11,12 +11,13 @@
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/mfinjeong/ROUND-ROBIN-SIM"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/round-robin.svg" /><img src="./assets/light/round-robin.svg" width="268" alt="Round Robin Simulator: visualize how a CPU scheduler shares time between processes." /></picture></a>
-  <a href="https://github.com/mfinjeong/NeoChem"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/neochem.svg" /><img src="./assets/light/neochem.svg" width="268" alt="NeoChem: learn chemistry on Android with Kotlin and Jetpack Compose." /></picture></a>
-  <a href="https://github.com/mfinjeong/WarrantyIDEA-BETA"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/warranty.svg" /><img src="./assets/light/warranty.svg" width="268" alt="WarrantyIDEA: explore a frontend prototype for warranties and after-sales service." /></picture></a>
+  <a href="https://github.com/mfinjeong/ROUND-ROBIN-SIM"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/round-robin.svg" /><img src="./assets/light/round-robin.svg" width="300" alt="Round Robin Simulator: visualize how a CPU scheduler shares time between processes." /></picture></a>
+  <a href="https://github.com/mfinjeong/NeoChem"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/neochem.svg" /><img src="./assets/light/neochem.svg" width="300" alt="NeoChem: learn chemistry on Android with Kotlin and Jetpack Compose." /></picture></a><br />
+  <a href="https://github.com/mfinjeong/WarrantyIDEA-BETA"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/warranty.svg" /><img src="./assets/light/warranty.svg" width="300" alt="WarrantyIDEA: explore a frontend prototype for warranties and after-sales service." /></picture></a>
+  <a href="https://github.com/mfinjeong/UNO_VS_BOT"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/uno.svg" /><img src="./assets/light/uno.svg" width="300" alt="UNO VS BOT: play cards against three bots right in your browser." /></picture></a>
 </p>
 
-<p align="center"><a href="https://roundrobin-sim.vercel.app">Try the Round Robin Simulator live ↗</a></p>
+<p align="center">Try them live: <a href="https://roundrobin-sim.vercel.app">Round Robin Simulator ↗</a> · <a href="https://uno-vs-bot.vercel.app">UNO VS BOT ↗</a></p>
 
 ## Stack & tools
 
